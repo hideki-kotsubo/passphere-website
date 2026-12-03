@@ -211,8 +211,14 @@
             <p class="cl-toc-title">Versions</p>
             <ol>
               <li>
-                <a href="#v1-6-3">
+                <a href="#v1-7-0">
                   <span class="cl-toc-dot cl-toc-dot--current"></span>
+                  v1.7.0
+                </a>
+              </li>
+              <li>
+                <a href="#v1-6-3">
+                  <span class="cl-toc-dot"></span>
                   v1.6.3
                 </a>
               </li>
@@ -306,10 +312,26 @@
           <!-- Entries -->
           <div class="cl-content">
 
+            <div class="cl-item" id="v1-7-0">
+              <div class="cl-item-meta">
+                <span class="cl-version">v1.7.0</span>
+                <span class="cl-badge cl-badge--current">Latest</span>
+                <span class="cl-date">December 2026</span>
+              </div>
+              <ul class="cl-changes">
+                <li><span class="change-tag change-tag--new">New</span> A new Sync screen. Open Sync on two devices and they find each other. Devices on the same Wi-Fi appear automatically, and devices you've synced before appear from anywhere. Pick a device, then one, several or all of your vaults. A vault that's only on one device comes across too, once you enter its password</li>
+                <li><span class="change-tag change-tag--new">New</span> Pair with a code. If your other device doesn't show up (for example, when Safari's "Hide IP Address" is on), show an 8-digit code on one device and type it on the other. You only need to do this once per pair of devices</li>
+                <li><span class="change-tag change-tag--improved">Improved</span> Safer device check. The first time two devices sync, both show the same 6-digit code, so you know you're connected to your own device. After that they recognize each other, with no more "Allow" taps</li>
+                <li><span class="change-tag change-tag--improved">Improved</span> Syncing between different networks is more reliable. When a direct connection isn't possible, it goes through an encrypted relay. Your vault data stays end-to-end encrypted and is never stored on any server</li>
+                <li><span class="change-tag change-tag--improved">Improved</span> The Sync screen replaces Sync Now, QR-code Quick Sync, automatic sync when returning to the vault list, and the Trusted Devices and Sync Status screens. Offline Sync (QR code) is still there for syncing with no internet</li>
+                <li><span class="change-tag change-tag--fix">Fix</span> A later sync could skip some of a device's own recent changes. Every change now gets across</li>
+                <li><strong>Note:</strong> Update all your devices to 1.7.0. The new Sync can't connect to older versions</li>
+              </ul>
+            </div>
+
             <div class="cl-item" id="v1-6-3">
               <div class="cl-item-meta">
                 <span class="cl-version">v1.6.3</span>
-                <span class="cl-badge cl-badge--current">Latest</span>
                 <span class="cl-date">November 2026</span>
               </div>
               <ul class="cl-changes">
