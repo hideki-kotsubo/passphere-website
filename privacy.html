@@ -229,10 +229,10 @@
 
             <div class="policy-section" id="sync">
               <h2>Device Sync</h2>
-              <p>Passphere offers optional device-to-device sync. All sync methods are <strong>peer-to-peer</strong> — data travels directly between your devices without passing through any server we operate.</p>
+              <p>Passphere offers optional device-to-device sync. Your vault data always travels <strong>directly between your own devices</strong>, end-to-end encrypted. It is never sent to or stored on any server.</p>
               <ul>
-                <li><strong>Quick Sync (QR code)</strong> — uses a temporary peer-to-peer connection (via PeerJS). The connection is direct between your devices. No vault data is stored on the PeerJS signalling server; it is used only to establish the connection.</li>
-                <li><strong>Offline Sync</strong> — data is transferred by copy-pasting encrypted connection strings between devices manually. No network connection is required. No third party is involved.</li>
+                <li><strong>Sync</strong> — while the Sync screen is open, the app connects to our small connection service (hosted on Cloudflare) so your devices can find each other. It receives your device's name and a random device ID. It uses your network address only to show devices on the same network to each other, and keeps nothing once you close the Sync screen. If two devices can't connect directly (for example, on different networks), the encrypted connection may be relayed through Cloudflare, which cannot read it.</li>
+                <li><strong>Offline Sync (QR code)</strong> — devices exchange QR codes directly. No network connection is required. No third party is involved.</li>
               </ul>
               <p>In both cases, all data transferred during sync is encrypted before leaving your device. Only a device that already holds the correct master password can decrypt it.</p>
             </div>
@@ -248,7 +248,7 @@
               <p>Passphere does not share any user data with third parties. The app does not include advertising SDKs, behavioural analytics tools, or data brokers.</p>
               <p>The following third-party services are used in limited, non-personal capacities:</p>
               <ul>
-                <li><strong>PeerJS</strong> — used only to establish peer-to-peer connections during Quick Sync. No vault content passes through PeerJS servers.</li>
+                <li><strong>Cloudflare</strong> — hosts the connection service used during Sync and relays encrypted sync connections when a direct one isn't possible. Cloudflare cannot read vault data.</li>
                 <li><strong>Google Fonts</strong> — the promotional website loads the Inter typeface from Google's CDN. Google may log this request per their own privacy policy.</li>
                 <li><strong>Apple App Store / Google Play</strong> — if you purchase the iOS or Android app, your transaction is handled by Apple or Google under their respective privacy policies.</li>
               </ul>
